@@ -24,4 +24,5 @@ app/*.iml
 
 .idea/
 .vscode/
-test_gate*
+/test_gate
+*.exe
