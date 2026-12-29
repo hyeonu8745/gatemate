@@ -1,0 +1,10 @@
+digraph G {
+  graph [rankdir=LR, fontname="Pretendard", bgcolor="white", nodesep=0.35, ranksep=0.9, pad=0.35, newrank=true];
+  node [fontname="Pretendard", fontsize=14, shape=box, style="rounded,filled", fillcolor="#ffffff", color="#94a3b8", penwidth=1.3, margin="0.2,0.12", fontcolor="#0f172a"];
+  edge [fontname="Pretendard", fontsize=12, color="#64748b", fontcolor="#475569", arrowsize=0.75, penwidth=1.2];
+  open [label="열림", fillcolor="#dcfce7", color="#22c55e", penwidth=2]; closing [label="닫히는 중", fillcolor="#fef9c3", color="#eab308"];
+  closed [label="닫힘", fillcolor="#fee2e2", color="#ef4444", penwidth=2]; opening [label="열리는 중", fillcolor="#fef9c3", color="#eab308"];
+  open -> closing [label="닫기"]; closing -> closed [label="180도 도착"]; closed -> opening [label="열기"]; opening -> open [label="0도 도착"];
+  closing -> opening [label="열기 또는 충격", color="#ef4444", fontcolor="#b91c1c", penwidth=2];
+  opening -> opening [label="닫기는 거절 (409)"];
+}

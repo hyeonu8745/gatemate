@@ -1,0 +1,27 @@
+# 비밀값
+gate/gate_controller/config.h
+.env
+
+# 센서부
+__pycache__/
+.pytest_cache/
+logs/
+*.tflite
+
+# 앱: 플랫폼 폴더는 flutter create 로 만든다
+app/.dart_tool/
+app/build/
+app/android/
+app/ios/
+app/web/
+app/windows/
+app/linux/
+app/macos/
+app/test/
+app/.metadata
+app/.flutter-plugins*
+app/*.iml
+
+.idea/
+.vscode/
+test_gate*

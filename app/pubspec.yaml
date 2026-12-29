@@ -1,0 +1,15 @@
+name: gatemate
+description: GateMate 게이트 제어 앱
+publish_to: none
+version: 1.1.0
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+
+flutter:
+  uses-material-design: true
