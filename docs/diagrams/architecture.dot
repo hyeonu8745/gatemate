@@ -10,7 +10,7 @@ digraph G {
     sens -> ctl;
   }
   subgraph cluster_g {
-    label="게이트부 (ESP32-CAM)"; labeljust=l; fontsize=14; fontcolor="#475569"; color="#fb923c"; style="rounded"; bgcolor="#fff7ed"; margin=16;
+    label="게이트부 (ESP32-CAM)"; labeljust=r; fontsize=14; fontcolor="#475569"; color="#fb923c"; style="rounded"; bgcolor="#fff7ed"; margin=16;
     esp [label="HTTP 서버 :80\n문 상태 관리", fillcolor="#ffedd5", color="#f97316", penwidth=2];
     servo [label="서보모터 MG996R"]; shock [label="진동 센서 SW-420"];
     esp -> servo; shock -> esp;
